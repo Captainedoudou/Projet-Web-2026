@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -7,38 +7,43 @@
     <title>HTML + CSS</title>
     <link rel="stylesheet" href="main_page_css.css" />
   </head>
-
   <body>
+
+  <header>
     <h1>PROJET 2026</h1>
-    <h3>-EULALIE-</h3>
-    <button class="Buttons" id="EU">
-      <a href="first_page_EU.html">EU</a>
-    </button>
+  </header>
 
-    <button class="Buttons" id="EU_2">
-      <a href="second_page_EU.html">EU</a>
-    </button>
+  <main class="conteneur-3-colonnes">
+    
+    <div class="colonne">
+      <h3>EULALIE</h3>
+      <div class="groupe-boutons">
+        <ul>
+          <li><a href="first_page_EU.html" class="Buttons" id="EU_1"> BLACKPINK</a></li>
+          <li><a href="second_page_EU.html" class="Buttons" id="EU_2">LNGSHOT</a></li>
+        </ul>
+      </div>
+    </div>
 
-    <h3>-CORENTIN-</h3>
-    <button class="Buttons" id="CO">
-      <a href="...">CO</a>
-    </button>
+    <div class="colonne">
+      <h3>CORENTIN</h3>
+      <div class="groupe-boutons">
+        <ul>
+          <li><a href="first_page_CO.html" class="Buttons" id="CO_1">Page 1</a></li>
+          <li><a href="second_page_CO.html" class="Buttons" id="CO_2">Page 2</a></li>
+        </ul>
+      </div>
+    </div>
 
-    <button class="Buttons" id="CO">
-      <a href="...">CO</a>
-    </button>
+    <div class="colonne">
+      <h3>TIMOTHE</h3>
+      <div class="groupe-boutons">
+        <a href="first_page_TI.html" class="Buttons" id="TI_1">Page 1</a>
+        <a href="second_page_TI.html" class="Buttons" id="TI_2">Page 2</a>
+      </div>
+    </div>
 
-    <h3>-TIMOTHE-</h3>
-    <button class="Buttons" id="TI">
-      <a href="...">TI</a>
-    </button>
+  </main>
 
-    <button class="Buttons" id="TI">
-      <a href="...">TI</a>
-    </button>
-
-    <script>
-      console.log("Mon script fonctionne !");
-    </script>
-  </body>
+</body>
 </html>
